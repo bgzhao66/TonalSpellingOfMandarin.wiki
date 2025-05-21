@@ -67,7 +67,7 @@
 | uei (威)              | uei          | wei          | uea          | uey          |
 
 说明：
-1. 这其实是 首元音（<code>i</code>、<code>u</code>、<code>ü</code>）+ 单或多字母元音 的形式。
+1. 这其实是由 首元音（<code>i</code>、<code>u</code>、<code>ü</code>）+ 单或多字母元音 形式的。
 2. 元音复合韵母的二声，是以半元音<code>y</code>或<code>w</code>开始，通过把首元音的第一个字母替换为对应的半元音形成。
 3. 元音复合韵母的三声和四声，均是对应韵母的末尾元音独立构成韵母时的三声和四声的拼写形式。
 
@@ -106,7 +106,7 @@
 | ueng (翁)             | ueng         | weng         | ueeng        | uemg         |
 
 说明：
-1. 这其实是 首元音（<code>i</code>、<code>u</code>、<code>ü</code>）+ 单字母元音 + 尾辅音 的形式。
+1. 这其实是由 首元音（<code>i</code>、<code>u</code>、<code>ü</code>）+ 单字母元音 + 尾辅音 形式的。
 2. 二声形式，是把首元音的首字母，替换成对对应的半元音<code>y<code>或<code>w</code>形成。
 3. 三声形式，是把次元音（也是末元音），替换成对应的元音构成韵母的三声形式而形成。
 4. 四声形式，是把尾辅音替换成其四声形式；即把其中的字母<code>n</code>替换成<code>m</code>。
