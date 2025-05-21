@@ -49,7 +49,7 @@
 
 说明：
 1. 二声，均是在一声拼写形式的末尾增加了字母<code>r</code>.
-2. 元音<code>eu</code>实际上是单元音，在现代汉语拼音中为<code>ü</code>， 和<code>i</code>和<code>u</code>相同。它们的上声表示，都遵从了半元音字母<code>y</code>和<code>w</code>出现在拼写的前面，表示单元音韵母的拼写一部分，表示该单元音韵母的上声。
+2. 元音<code>eu</code>实际上是单元音，在现代汉语拼音中为<code>ü</code>， 和<code>i</code>和<code>u</code>相同。它们的上声表示，都遵从了半元音字母<code>y</code>和<code>w</code>出现在拼写的前面，作为单元音韵母的拼写一部分，表示该单元音韵母的上声。
 3. 双字母元音韵母的四声末尾，均以<code>y</code>或<code>w</code>结尾；因为其对应的一声或三声拼写中以字母<code>i</code>或<code>u</code>结尾。
 4. 此外，元音<code>ao</code>的一声，没有和三声交换，是为了尽量保持现代汉语拼音方案一致；同时，元音<code>ao</code>和<code>ou</code>的三声和四声的拼写形式，在英文中的读音也和汉语拼音方案对应元音相近。
 
