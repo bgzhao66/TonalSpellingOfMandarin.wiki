@@ -18,15 +18,38 @@
 
 通过韵母拼写变化表示四个声调的变化。 一声（阴平），基本采用了现代汉语拼音中不带声调标号的拼音表示；二声（阳平）、三（上声）、四声（去声），分别在一声的拼写方式基础按照统一规则进行变化。
 
-一般而言，
+一般原则如下，
 1. 现代汉语拼音的不带调号基本形式, 除了<code>er（儿）</code>和<code>ü（迂）</code>分别调整为<code>erl（儿）</code>和<code>eu（迂）</code>, 表示一声。
 2. 元音结尾添加<code>r</code>，多字母元音中的**开头**字母<code>i</code>变为<code>y</code>和开头字母<code>u</code>变成<code>w</code>，表示二声。
 3. 单字母元音<code>a</code>、<code>o</code>和<code>e</code>双写，<code>i</code>、<code>u</code>和双字母元音<code>eu</code>在前面添加或形变<code>y</code>、<code>w</code>，以及其他元音拼写或衍生的变形，表示三声。
 4. 单字母元音结尾添加<code>h</code>，多字母元音中的**结尾**字母<code>i</code>变为<code>y</code>和结尾字母<code>u</code>变成<code>w</code>，以及以辅音<code>n</code>和<code>ng</code>结尾的韵母中的字母<code>n</code>变为<code>m</code>，表示四声。
 
 ### 单字母元音韵母
+| **Final (Base Form)** | **1st Tone** | **2nd Tone** | **3rd Tone** | **4th Tone** |
+| --------------------- | ------------ | ------------ | ------------ | ------------ |
+| a (啊)                | a            | ar           | aa           | ah           |
+| o (喔)                | o            | or           | oo           | oh           |
+| e (鹅)                | e            | er           | ee           | eh           |
+| i (衣)                | i            | ir           | yi           | ih           |
+| u (乌)                | u            | ur           | wu           | uh           |
+
+说明：
+1. 单字母元音韵母的四声，均以<code>h</code>结尾。
 
 ### 双字母元音韵母
+| **Final (Base Form)** | **1st Tone** | **2nd Tone** | **3rd Tone** | **4th Tone** |
+| --------------------- | ------------ | ------------ | ------------ | ------------ |
+| ai (哀)               | ai           | air          | ae           | ay           |
+| ei (欸)               | ei           | eir          | ea           | ey           |
+| ao (熬)               | ao           | aor          | au           | aw           |
+| ou (欧)               | ou           | our          | oa           | ow           |
+| eu (迂)               | eu           | eur          | yu           | ew           |
+
+说明：
+1. 二声，均是在一声拼写形式的末尾增加了字母<code>r</code>.
+2. 元音<code>eu</code>实际上是单元音，在现代汉语拼音中为<code>ü</code>， 和<code>i</code>和<code>u</code>相同。它们的上声表示，都遵从了半元音字母<code>y<code>和<code>w</code>出现在拼写的前面，表示单元音韵母的拼写一部分，表示该单元音韵母的上声。
+3. 双字母元音韵母的四声末尾，均以<code>y</code>或<code>w</code>结尾；因为其对应的一声或三声拼写中以字母<code>i</code>或<code>u</code>结尾。
+4. 此外，元音<code>ao</code>的一声，没有和三声交换，是为了尽量保持现代汉语拼音方案一致，降低学习负担；同时，元音<code>ao</code>和<code>ou</code>的三声和四声的拼写形式，在英文中的读音也和汉语拼音方案对应元音相近，这同时也降低了学习负担。
 
 ### 元音复合韵母
 
