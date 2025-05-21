@@ -34,7 +34,8 @@
 | u (乌)                | u            | ur           | wu           | uh           |
 
 说明：
-1. 单字母元音韵母的四声，均以<code>h</code>结尾。
+1. 二声，均是在一声拼写形式的末尾增加了字母<code>r</code>.
+2. 单字母元音韵母的四声，均以<code>h</code>结尾。
 
 ### 双字母元音韵母
 | **Final (Base Form)** | **1st Tone** | **2nd Tone** | **3rd Tone** | **4th Tone** |
@@ -47,11 +48,28 @@
 
 说明：
 1. 二声，均是在一声拼写形式的末尾增加了字母<code>r</code>.
-2. 元音<code>eu</code>实际上是单元音，在现代汉语拼音中为<code>ü</code>， 和<code>i</code>和<code>u</code>相同。它们的上声表示，都遵从了半元音字母<code>y<code>和<code>w</code>出现在拼写的前面，表示单元音韵母的拼写一部分，表示该单元音韵母的上声。
+2. 元音<code>eu</code>实际上是单元音，在现代汉语拼音中为<code>ü</code>， 和<code>i</code>和<code>u</code>相同。它们的上声表示，都遵从了半元音字母<code>y</code>和<code>w</code>出现在拼写的前面，表示单元音韵母的拼写一部分，表示该单元音韵母的上声。
 3. 双字母元音韵母的四声末尾，均以<code>y</code>或<code>w</code>结尾；因为其对应的一声或三声拼写中以字母<code>i</code>或<code>u</code>结尾。
 4. 此外，元音<code>ao</code>的一声，没有和三声交换，是为了尽量保持现代汉语拼音方案一致，降低学习负担；同时，元音<code>ao</code>和<code>ou</code>的三声和四声的拼写形式，在英文中的读音也和汉语拼音方案对应元音相近，这同时也降低了学习负担。
 
 ### 元音复合韵母
+| **Final (Base Form)** | **1st Tone** | **2nd Tone** | **3rd Tone** | **4th Tone** |
+| --------------------- | ------------ | ------------ | ------------ | ------------ |
+| eue (约)              | eue          | yue          | euee         | eueh         |
+| ia (呀)               | ia           | ya           | iaa          | iah          |
+| ie (耶)               | ie           | ye           | iee          | ieh          |
+| iao (腰)              | iao          | yao          | iau          | iaw          |
+| iou (忧)              | iou          | you          | ioa          | iow          |
+| ua (蛙)               | ua           | wa           | uaa          | uah          |
+| uo (窝)               | uo           | wo           | uoo          | uoh          |
+| uai (歪)              | uai          | wai          | uae          | uay          |
+| uei (威)              | uei          | wei          | uea          | uey          |
+
+说明：
+1. 元音复合韵母的二声，均是以半元音<code>y</code>或<code>w</code>开始。
+2. 元音复合韵母的三声和四声，均是对应韵母的末尾元音独立构成韵母时的三声和四声的拼写形式。
+
+注意: 这两个半元音出现在，单元音韵母<code>i</code>、<code>u</code>和<code>ü</code>的三声拼写形式前面，因为这时这个单元音韵母的元音，既是首元音同时又是尾元音，因为它是唯一的元音；与此同时，而当这两个半元音出现韵母的末尾时，就表示四声了。
 
 ### 单字母元音+辅音复合韵母
 
